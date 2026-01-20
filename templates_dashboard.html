@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Zad Talib</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h2>مرحبا {{ student.name }}</h2>
+    <button onclick="toggleDark()">🌙</button>
+</header>
+
+<div class="buttons">
+    <button onclick="openChat('specialty')">💬 دردشة التخصص</button>
+    <button onclick="openChat('group')">👥 دردشة الفوج</button>
+    <button>🚌 النقل</button>
+    <button>📅 رزنامة</button>
+    <button>📊 النقاط</button>
+</div>
+
+<div id="chat" class="chat-box hidden">
+    <div id="messages"></div>
+    <input id="msg" placeholder="اكتب رسالة">
+    <button onclick="sendMessage()">إرسال</button>
+</div>
+
+<script>
+    const STUDENT = "{{ student.name }}";
+</script>
+<script src="/static/script.js"></script>
+</body>
+</html>
